@@ -18,7 +18,7 @@
     },
     "Copyright Claims Policy": {
       "fetch": "https://www.youtube.com/intl/en_be/howyoutubeworks/policies/copyright/",
-      "select": ".yt-main.copyright",
+      "select": "main",
       "remove": [
         ".ytr-hero__eyebrow",
         ".ytr-link > svg",
@@ -26,8 +26,11 @@
         "section.hero-section .lb-grid__cell--span-12",
         "img",
         "svg",
-        ".mobile-only"
-      ]
+        ".mobile-only",
+        ".glue-jumplinks__list",
+        "#explore-more"
+      ],
+      "executeClientScripts": true
     },
     "Community Guidelines": {
       "select": [
