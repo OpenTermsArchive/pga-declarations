@@ -13,6 +13,7 @@ dataset: http://134.102.58.70/collection-api/v1/dataset/latest/download
 declarations: https://github.com/OpenTermsArchive/pga-declarations
 versions: https://github.com/OpenTermsArchive/pga-versions
 snapshots: https://github.com/OpenTermsArchive/pga-snapshots
+trackingResults: https://github.com/OpenTermsArchive/pga-tracking-results
 donations: https://opencollective.com/opentermsarchive
 logo: https://opentermsarchive.org/images/collections/platform-governance-archive.png
 languages: [en]
